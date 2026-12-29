@@ -19,41 +19,46 @@ Armo, reparo y mantengo computadoras por mi cuenta desde 2014. Me gusta encontra
 
 ## Stack y herramientas
 
-### Soporte, sistemas y contenedores
+### Soporte y sistemas
 ![Windows](https://img.shields.io/badge/Windows-282C34?style=flat-square)
 ![Linux](https://img.shields.io/badge/Linux-282C34?style=flat-square&logo=linux&logoColor=FCC624)
-![Docker](https://img.shields.io/badge/Docker-282C34?style=flat-square&logo=docker&logoColor=2496ED)
-![Docker Compose](https://img.shields.io/badge/Docker_Compose-282C34?style=flat-square&logo=docker&logoColor=2496ED)
 ![Hardware](https://img.shields.io/badge/Hardware_%26_PC_Build-282C34?style=flat-square)
 ![Microsoft Office](https://img.shields.io/badge/Microsoft_Office-282C34?style=flat-square)
 ![Redes](https://img.shields.io/badge/IP_%2F_DNS_%2F_Wi--Fi-282C34?style=flat-square)
 
-### Desarrollo, bases de datos y APIs
+### Contenedores, APIs y control de versiones
+![Docker](https://img.shields.io/badge/Docker-282C34?style=flat-square&logo=docker&logoColor=2496ED)
+![Docker Compose](https://img.shields.io/badge/Docker_Compose-282C34?style=flat-square&logo=docker&logoColor=2496ED)
+![Bruno](https://img.shields.io/badge/Bruno-282C34?style=flat-square&logo=bruno&logoColor=F4AA41)
+![Postman](https://img.shields.io/badge/Postman-282C34?style=flat-square&logo=postman&logoColor=FF6C37)
+![Git](https://img.shields.io/badge/Git-282C34?style=flat-square&logo=git&logoColor=F05032)
+
+### Bases de datos y datos
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-282C34?style=flat-square&logo=postgresql&logoColor=4169E1)
+![MySQL](https://img.shields.io/badge/MySQL-282C34?style=flat-square&logo=mysql&logoColor=4479A1)
+![SQLite](https://img.shields.io/badge/SQLite-282C34?style=flat-square&logo=sqlite&logoColor=0F80CC)
+![Python](https://img.shields.io/badge/Python-282C34?style=flat-square&logo=python&logoColor=3776AB)
+![Pandas](https://img.shields.io/badge/Pandas-282C34?style=flat-square&logo=pandas&logoColor=white)
+
+### Desarrollo web y mobile
 ![JavaScript](https://img.shields.io/badge/JavaScript-282C34?style=flat-square&logo=javascript&logoColor=F7DF1E)
 ![TypeScript](https://img.shields.io/badge/TypeScript-282C34?style=flat-square&logo=typescript&logoColor=3178C6)
 ![React](https://img.shields.io/badge/React-282C34?style=flat-square&logo=react&logoColor=61DAFB)
 ![React Native](https://img.shields.io/badge/React_Native-282C34?style=flat-square&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-282C34?style=flat-square&logo=nodedotjs&logoColor=339933)
 ![Express](https://img.shields.io/badge/Express-282C34?style=flat-square&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-282C34?style=flat-square&logo=postgresql&logoColor=4169E1)
-![MySQL](https://img.shields.io/badge/MySQL-282C34?style=flat-square&logo=mysql&logoColor=4479A1)
-![SQLite](https://img.shields.io/badge/SQLite-282C34?style=flat-square&logo=sqlite&logoColor=0F80CC)
-![Python](https://img.shields.io/badge/Python-282C34?style=flat-square&logo=python&logoColor=3776AB)
-![Pandas](https://img.shields.io/badge/Pandas-282C34?style=flat-square&logo=pandas&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-282C34?style=flat-square&logo=html5&logoColor=E34F26)
 ![CSS](https://img.shields.io/badge/CSS-282C34?style=flat-square&logo=css&logoColor=663399)
-![Bruno](https://img.shields.io/badge/Bruno-282C34?style=flat-square&logo=bruno&logoColor=F4AA41)
-![Postman](https://img.shields.io/badge/Postman-282C34?style=flat-square&logo=postman&logoColor=FF6C37)
-![Git](https://img.shields.io/badge/Git-282C34?style=flat-square&logo=git&logoColor=F05032)
 
 ---
 
 ## Proyectos académicos en equipo
 
-| Proyecto | Qué hace | Mi aporte | Stack |
+| Proyecto | Qué hace | En qué trabajé | Stack |
 | --- | --- | --- | --- |
 | [Reservas deportivas](https://github.com/ferm11n/Reservas-Deportivas-TPI) | App móvil para reservar canchas municipales con código QR, modo sin conexión y roles | Widget del clima, compartir reservas, comprobante PDF y correcciones en SQLite | React Native · TypeScript · SQLite |
-| [Reservas de salones](https://github.com/ferm11n/PROGIII-Grupo-AI) | Sistema web para reservar salones con usuarios, roles y autenticación | Notificaciones por correo, reportes PDF/CSV y lógica de negocio en servicios | Node.js · Express · MySQL |
+| [Reservas de salones](https://github.com/ferm11n/PROGIII-Grupo-AI) | Sistema web y API REST para reservar salones con usuarios, roles y autenticación | Notificaciones por correo, reportes PDF/CSV y lógica de negocio en servicios | Node.js · Express · MySQL · Bruno |
+| [Catálogo de salones (IDW)](https://github.com/ferm11n/IDW-SA-UNER) | Sitio web responsivo con catálogo interactivo, filtros, presupuestos y almacenamiento local | Página de contacto, UI de login y panel de usuario, catálogo, paginación y ajustes responsivos | HTML5 · CSS3 · Bootstrap · JavaScript |
 
 ---
 
