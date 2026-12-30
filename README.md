@@ -19,26 +19,29 @@ Armo, reparo y mantengo computadoras por mi cuenta desde 2014. Me gusta encontra
 
 ## Stack y herramientas
 
-### Soporte y sistemas
+### Soporte, sistemas y contenedores
 ![Windows](https://img.shields.io/badge/Windows-282C34?style=flat-square)
 ![Linux](https://img.shields.io/badge/Linux-282C34?style=flat-square&logo=linux&logoColor=FCC624)
 ![Hardware](https://img.shields.io/badge/Hardware_%26_PC_Build-282C34?style=flat-square)
 ![Microsoft Office](https://img.shields.io/badge/Microsoft_Office-282C34?style=flat-square)
 ![Redes](https://img.shields.io/badge/IP_%2F_DNS_%2F_Wi--Fi-282C34?style=flat-square)
-
-### Contenedores, APIs y control de versiones
 ![Docker](https://img.shields.io/badge/Docker-282C34?style=flat-square&logo=docker&logoColor=2496ED)
 ![Docker Compose](https://img.shields.io/badge/Docker_Compose-282C34?style=flat-square&logo=docker&logoColor=2496ED)
-![Bruno](https://img.shields.io/badge/Bruno-282C34?style=flat-square&logo=bruno&logoColor=F4AA41)
-![Postman](https://img.shields.io/badge/Postman-282C34?style=flat-square&logo=postman&logoColor=FF6C37)
 ![Git](https://img.shields.io/badge/Git-282C34?style=flat-square&logo=git&logoColor=F05032)
 
-### Bases de datos y datos
+### Bases de datos y APIs
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-282C34?style=flat-square&logo=postgresql&logoColor=4169E1)
 ![MySQL](https://img.shields.io/badge/MySQL-282C34?style=flat-square&logo=mysql&logoColor=4479A1)
 ![SQLite](https://img.shields.io/badge/SQLite-282C34?style=flat-square&logo=sqlite&logoColor=0F80CC)
+![Bruno](https://img.shields.io/badge/Bruno-282C34?style=flat-square&logo=bruno&logoColor=F4AA41)
+![Postman](https://img.shields.io/badge/Postman-282C34?style=flat-square&logo=postman&logoColor=FF6C37)
+
+### Ciencia de datos
 ![Python](https://img.shields.io/badge/Python-282C34?style=flat-square&logo=python&logoColor=3776AB)
+![NumPy](https://img.shields.io/badge/NumPy-282C34?style=flat-square&logo=numpy&logoColor=4DABCF)
 ![Pandas](https://img.shields.io/badge/Pandas-282C34?style=flat-square&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-282C34?style=flat-square)
+![Google Colab](https://img.shields.io/badge/Google_Colab-282C34?style=flat-square&logo=googlecolab&logoColor=F9AB00)
 
 ### Desarrollo web y mobile
 ![JavaScript](https://img.shields.io/badge/JavaScript-282C34?style=flat-square&logo=javascript&logoColor=F7DF1E)
